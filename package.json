@@ -1,7 +1,7 @@
 {
   "name": "landrive",
   "version": "1.1.0",
-  "description": "LAN File Sharing App - like Google Drive on your local network",
+  "description": "LANDrive - A lightweight, fast, and privacy-focused peer-to-peer file sharing application for local networks. Share files between devices instantly with zero internet dependency.",
   "main": "src/main/main.js",
   "scripts": {
     "start": "electron .",
